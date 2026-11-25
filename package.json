@@ -30,7 +30,7 @@
     "url": "https://github.com/wmfs/tymly/issues"
   },
   "dependencies": {
-    "@wmfs/lerna-sync": "1.43.0"
+    "@wmfs/lerna-sync": "1.44.0"
   },
   "config": {
     "commitizen": {
